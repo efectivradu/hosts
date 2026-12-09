@@ -27,3 +27,4 @@ do
         verifica_ip "$nume" "$ip" "$server_dns"
     fi
 done
+echo "hey"
